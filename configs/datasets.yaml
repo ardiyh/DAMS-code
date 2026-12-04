@@ -1,0 +1,22 @@
+# Event configuration per dataset. Thresholds are swept; the values below are the
+# operating points reported in the main tables.
+sdwpf:
+  event: ramp
+  delta: 0.20
+  delta_sweep: [0.10, 0.20, 0.30]
+  capacity_quantile: 0.99
+solar-al:
+  event: ramp
+  delta: 0.20
+  delta_sweep: [0.10, 0.20, 0.30]
+  capacity_quantile: 0.99
+metr-la:
+  event: congestion
+  theta: 0.60
+  theta_sweep: [0.50, 0.60, 0.70]
+  free_flow_quantile: 0.95
+pems-bay:
+  event: congestion
+  theta: 0.60
+  theta_sweep: [0.50, 0.60, 0.70]
+  free_flow_quantile: 0.95

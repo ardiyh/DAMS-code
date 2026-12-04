@@ -1,0 +1,11 @@
+# CPU-only evaluation code. No GPU or chronos-forecasting package is needed.
+torch>=2.0.0
+torch_geometric>=2.4.0
+numpy
+pandas
+scipy
+matplotlib
+tables
+pytest>=7.0
+pyyaml
+pymodbus==3.6.9  # analysis/scada_sil.py only
